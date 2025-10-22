@@ -1,0 +1,17 @@
+{
+  "name": "dashboard",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular",
+  "server": {
+    "proxy" : {
+      "/api": {
+        "target": "",
+        "changeOrigin": true,
+        "secure": false
+      
+      }
+    }
+  }
+}
